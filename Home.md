@@ -9,10 +9,6 @@ Configuration files:
 * `.vimrc`
 * `.xinitrc`
 
-# Configuration
+# Enhance bash files
 
-* add line `source ~/git-completion.bash` at the end of the file: `.bashrc`
-
-# Installation
-
-* install git from source and copy `git-completion.bash` + add specific line
+* Learn and experiment with bash: http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_02_01.html
