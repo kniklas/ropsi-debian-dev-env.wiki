@@ -2,11 +2,9 @@
 
 `ropsi` - message _No attributes selected_, display help
 
-`ropsi [run|config]` - run simulation
+`ropsi [run|config]` - run simulation or perform configuration
 
-`ropsi [-i][--interactive] config.[engine].[name]` - spexify a name of engine
-
-`ropsi [-i][--interactive] config.[engine].[thrust|fuel|oxidiser]`
+`ropsi [-i][--interactive] config.[engine].[name|thrust|propellant]`
 
 `ropsi [-i][--interactive] config.[engine].[fuel|oxidiser].[name]` - specify a name of fuel or oxidiser mixture
 
@@ -16,7 +14,30 @@
 
 Rocket
 
-Engine
+#### Engine
+
+* name
+* thrust
+* propellant
+
+#### Propellant 
+
+* name
+* ratio type (O/F, phi)
+* fuel to oxidizer ratio (fixed or variable)
+* ratio mass type: mass, molecular
+
+Stages: 
+
+* entry (liquid, solid or gaseus)
+* pre-combustion (gaseous)
+* combustion (gaseous)
+
+#### Fuel / Oxidizer
+
+* name
+* species list - e.g. `"O2, N2, CO2"
+* species ratio (fixed or variable) - in variable ratio definition provide: name of specie, start, end and step mass - e.g. `(specie="O2", start=0.1, end=0.5, step=0.1)`, with fixed ratio: `(specie="O2", start=0.2)`
 
 ### Example usage 
 
