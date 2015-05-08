@@ -2,6 +2,10 @@
 
 `ropsi` - message _No attributes selected_, display help
 
+`ropsi engine.name=Alaska`
+
+`ropsi fuel.species=CH4,H2O`
+
 `ropsi [run|config]` - run simulation or perform configuration
 
 `ropsi [-i][--interactive] config.[engine].[name|thrust|propellant]`
